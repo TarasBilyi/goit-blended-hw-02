@@ -1,0 +1,64 @@
+:where(*, *::before, *::after) {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:where(html) {
+  color-scheme: light dark;
+  scroll-behavior: smooth;
+  text-size-adjust: none;
+  -webkit-text-size-adjust: none;
+  interpolate-size: allow-keywords;
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :where(html) {
+    scroll-behavior: auto;
+  }
+}
+
+:where(body) {
+  min-block-size: 100svb;
+  line-height: 1.5;
+}
+
+:where(img, picture, video, canvas, svg) {
+  display: block;
+  max-inline-size: 100%;
+  block-size: auto;
+}
+
+:where(a) {
+  text-decoration: none;
+}
+
+:where(input, button, textarea, select) {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: none;
+  appearance: none;
+}
+
+:where(button) {
+  cursor: pointer;
+}
+
+:where(p, h1, h2, h3, h4, h5, h6) {
+  overflow-wrap: break-word;
+  text-wrap: pretty;
+}
+
+:where(h1, h2, h3, h4, h5, h6) {
+  text-wrap: balance;
+}
+
+:where(ul, ol) {
+  list-style: none;
+}
+
+:where(#root, #__next) {
+  isolation: isolate;
+}
